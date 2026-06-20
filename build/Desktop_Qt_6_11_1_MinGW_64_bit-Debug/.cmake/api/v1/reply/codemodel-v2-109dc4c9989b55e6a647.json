@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-ac652205027b26476482.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Task1_TemperatureConverter",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Task1_TemperatureConverter::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Task1_TemperatureConverter-Debug-c7988972bc9ab0b1aca6.json",
+					"name" : "Task1_TemperatureConverter",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Task1_TemperatureConverter_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Task1_TemperatureConverter_autogen-Debug-c7d9e395cb74fe4c1b5f.json",
+					"name" : "Task1_TemperatureConverter_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Task1_TemperatureConverter_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Task1_TemperatureConverter_autogen_timestamp_deps-Debug-b8e44dbb950a62101a64.json",
+					"name" : "Task1_TemperatureConverter_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "P:/Task1_TemperatureConverter/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug",
+		"source" : "P:/Task1_TemperatureConverter"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
